@@ -1,0 +1,5 @@
+{
+  "name": "TrafficAgent — AI Command Center",
+  "description": "Neuro-Symbolic Traffic Analytics dashboard, camera calibration, and zone editor",
+  "requestFramePermissions": []
+}

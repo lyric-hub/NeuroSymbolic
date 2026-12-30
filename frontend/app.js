@@ -2,7 +2,7 @@
    TrafficAgent — Frontend Application Logic v2
    =================================================== */
 
-const API_BASE = "http://localhost:8000";
+const API_BASE = "";
 
 // ===== Navigation =====
 const sidebar      = document.getElementById("sidebar");
@@ -258,7 +258,9 @@ runPhysicsBtn.addEventListener("click", async () => {
     const runPhysics = document.getElementById("chkPhysics").checked;
     const runVlm     = document.getElementById("chkVlm").checked;
     if (!runPhysics && !runVlm) {
-        alert("Select at least one of Physics or VLM.");
+        physicsProgress.style.display = "block";
+        physicsProgressFill.style.width = "0%";
+        physicsProgressLabel.textContent = "Select at least one of Physics or VLM.";
         return;
     }
 
